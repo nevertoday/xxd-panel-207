@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 207｜Airy Blue Mixed-media Collage Insert: compresses a photo into one small, centred mixed-media collage block, like a magazine insert, journal page or collage card — photo fragments, fine black line drawing, handwritten-style notes, paper pieces and a few collage shapes, cropped or combined — with only a few extra line marks, paper scraps, arrows, symbols or tiny notes around it and the odd hint of tape or sticky note. Light blue, misty blue, powder blue, white or off-white carry the page, fine black lines give structure, a little deep blue adds rhythm and a touch of pale yellow or soft gold may accent it, all in wide whitespace with small relaxed handwritten-style captions. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-207 or asks for airy mixed-media collage, scrapbook or zine-style editorial inserts from a photo.",
-  "short_description": "浅蓝白混合媒介插页：把照片做成居中的一小块照片加线稿拼贴，浅蓝白底，配手写式注记",
+  "short_description": "雾蓝毛边照·混合媒介拼贴·纸面相册：把照片做成居中的一小块照片加线稿拼贴，浅蓝白底，配手写式注记",
   "zh-CN": {
-    "name": "浅蓝白混合媒介插页",
+    "name": "雾蓝毛边照·混合媒介拼贴·纸面相册",
+    "old_name": "浅蓝白混合媒介插页",
+    "open": "浅蓝晕染的白纸上，半透明胶带粘着一小块毛边照片。细黑线从边上伸出，四周散着几行手写短句。",
+    "points": [
+      {
+        "title": "胶带改了花的去处",
+        "text": "湖畔教堂那张，紫色鸢尾落在了米白毛边纸上。灰白胶带横着贴住黄白小花的茎，下面露出一截。靠这纸片和胶带，岸边鲜花成了纸上标本。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "方框关不住那道浪",
+        "text": "日落冲浪那张，照片端正贴在中央，细黑线却没守边界。它划过浪面时变成白线，甩出右边拐弯又变回黑线。这一笔出格，把浪头的走势牵进了纸面。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "「小画幅居中」管的是照片占多大地方。缩到中间一小块，人反而会凑近了看，像翻到相册里夹着的一张。拍得有点糊的合影也能用，照片一小，糊就不明显了。",
+    "trick_prompt": "浅蓝白水彩晕染纸底，小画幅居中贴毛边照片，配半透明胶带；四周散落细黑线稿、撕边纸片与手写短句。",
+    "when": "旅行风景和海边日常：湖畔小镇、海上帆船，或墙头一排小猫。",
     "tagline": "把照片做成居中的一小块照片加线稿拼贴，像浅蓝白底上的一页杂志插页。",
     "look": "真正的主体缩在下半部分中央的一小块，像杂志插页、手账内页或拼贴卡片，由照片片段、细黑线线稿、手写式标注、纸片和少量拼贴形状组成，可以裁切、压缩或组合。周围只有极少的辅助线稿、纸片、箭头、符号或小字，偶尔有一点胶带或便笺感。底色是浅蓝、雾蓝、粉蓝、白色或米白，黑色细线搭结构，少量深蓝加节奏，偶尔一点浅黄或淡金。四周大量留白，配几处细小松弛的手写感注释。",
     "traits": [

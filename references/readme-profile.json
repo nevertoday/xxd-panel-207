@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 207｜Airy Blue Mixed-media Collage Insert: compresses a photo into one small, centred mixed-media collage block, like a magazine insert, journal page or collage card — photo fragments, fine black line drawing, handwritten-style notes, paper pieces and a few collage shapes, cropped or combined — with only a few extra line marks, paper scraps, arrows, symbols or tiny notes around it and the odd hint of tape or sticky note. Light blue, misty blue, powder blue, white or off-white carry the page, fine black lines give structure, a little deep blue adds rhythm and a touch of pale yellow or soft gold may accent it, all in wide whitespace with small relaxed handwritten-style captions. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-207 or asks for airy mixed-media collage, scrapbook or zine-style editorial inserts from a photo.",
+  "skill_description": "XXD Panel 207｜Mist-Blue Deckled Photo · Mixed-Media Collage · Paper Album: compresses a photo into one small, centred mixed-media collage block, like a magazine insert, journal page or collage card — photo fragments, fine black line drawing, handwritten-style notes, paper pieces and a few collage shapes, cropped or combined — with only a few extra line marks, paper scraps, arrows, symbols or tiny notes around it and the odd hint of tape or sticky note. Light blue, misty blue, powder blue, white or off-white carry the page, fine black lines give structure, a little deep blue adds rhythm and a touch of pale yellow or soft gold may accent it, all in wide whitespace with small relaxed handwritten-style captions. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-207 or asks for airy mixed-media collage, scrapbook or zine-style editorial inserts from a photo.",
   "short_description": "雾蓝毛边照·混合媒介拼贴·纸面相册：把照片做成居中的一小块照片加线稿拼贴，浅蓝白底，配手写式注记",
   "zh-CN": {
     "name": "雾蓝毛边照·混合媒介拼贴·纸面相册",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Airy Blue Mixed-media Collage Insert",
+    "name": "Mist-Blue Deckled Photo · Mixed-Media Collage · Paper Album",
+    "old_name": "Airy Blue Mixed-media Collage Insert",
+    "open": "On white paper washed with pale blue, a small deckle-edged photo is held by translucent tape. Fine black linework reaches out from its edges, with a few short handwritten phrases scattered around it.",
+    "points": [
+      {
+        "title": "Tape gives the flowers a new home",
+        "text": "In the lakeside church image, purple irises rest on warm-white deckle-edged paper. A strip of grey-white tape is stuck across the stems of the little yellow and white flowers, with a short length showing below it. The paper and tape turn lakeside blooms into specimens on a page.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "The wave spills past the frame",
+        "text": "In the sunset surfing image, the photo sits neatly in the centre, but the fine black line ignores the border. As it crosses the wave, it turns white, then loops out to the right and turns black again. That single line stepping outside the frame draws the wave's path onto the page.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "“Small image centred” is about how much space the photo takes up. Shrink it to a small patch in the middle and people lean in to look, as if they've found a photo tucked into an album. It works for slightly blurry group photos too: when the photo is small, the blur is less noticeable.",
+    "trick_prompt": "Pale blue and white watercolour-washed paper background, a small deckle-edged photo centred on the page, held with translucent tape; fine black line drawings, torn paper scraps and short handwritten notes scattered around it.",
+    "when": "Travel scenes and everyday moments by the sea: a lakeside town, a sailboat on the water, or a row of cats on a wall.",
     "tagline": "Turns a photo into a small centred photo-and-line collage, like a magazine insert on pale blue and white.",
     "look": "The real subject is shrunk into a small block in the middle, like a magazine insert, a journal page or a collage card, made of photo fragments, fine black line drawing, handwritten-style notes, scraps of paper and a few collage shapes; it can be cropped, compressed or combined. Around it are only a few extra line marks, paper pieces, arrows, symbols or small words, now and then with a hint of tape or a sticky note. The ground is light blue, misty blue, powder blue, white or off-white, fine black lines give structure, a little deep blue adds rhythm, and a touch of pale yellow or soft gold may appear. Wide whitespace surrounds it, with a few small, relaxed, handwritten-style notes.",
     "traits": [
@@ -63,13 +80,30 @@
     ]
   },
   "ja": {
-    "name": "淡い青と白の混合メディア挿絵",
-    "tagline": "写真を中央に置いた写真と線画の小さなコラージュにし、淡い青と白の地の雑誌の挿し込みページのようにします。",
+    "name": "青いちぎり縁写真・ミクストメディアコラージュ・紙アルバム",
+    "old_name": "淡い青と白の混合メディア挿絵",
+    "open": "淡い青がにじむ白い紙に、半透明のテープで縁の毛羽立った小さな写真が留められています。細い黒線が写真の縁から伸び、まわりには手書きの短い言葉が数行散っています。",
+    "points": [
+      {
+        "title": "テープで花の居場所を変える",
+        "text": "湖畔の教会の絵では、紫のアイリスが、縁の毛羽立った生成り色の紙に載っています。灰白色のテープが黄色と白の小さな花の茎を横切るように貼られています。その下から茎が少しのぞいています。この紙片とテープのおかげで、岸辺の花が紙の上の標本になっています。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "枠からはみ出す波の線",
+        "text": "夕日の中でサーフィンをする絵では、写真が中央にまっすぐ貼られていますが、細い黒線は枠に収まっていません。波の上を走る線は白くなり、右側へ飛び出して曲がると、また黒線に戻ります。このひと筆が枠を越えることで、波頭の流れが紙の上までつながっています。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "「小さな写真を中央に置く」手法では、写真が画面を占める大きさを調整します。中央に小さく置くと、かえって近づいて見たくなり、アルバムに挟まれた1枚のように感じられます。少しぼやけた集合写真にも使えます。写真が小さいと、ぼやけが目立ちにくくなります。",
+    "trick_prompt": "淡い青と白の水彩がにじむ紙の背景。小さな写真を中央に置き、毛羽立った縁を見せて貼る。半透明のテープを添える。まわりに細い黒の線画、破れた縁の紙片、手書きの短い言葉を散らす。",
+    "when": "旅行の風景や海辺の日常に。湖畔の町、海の帆船、または塀の上に並ぶ猫に。",
+    "tagline": "写真を中央に小さく置き、写真と線画を組み合わせたコラージュに仕立てます。淡い青と白を背景にした、雑誌の挿し込みページのようです。",
     "look": "本当の主役は画面中央の小さな一画にまとめられ、雑誌の挿し込みページ、手帳の中身、コラージュカードのように、写真の断片、細い黒の線画、手書き風の注記、紙片、少しのコラージュの形で構成されます。切り取ったり、縮めたり、組み合わせたりしてもかまいません。周りには補助の線画、紙片、矢印、記号、小さな文字がわずかにあるだけで、ときどきマスキングテープや付箋のような気配も入ります。地は淡い青、霧のような青、粉っぽい青、白、生成りで、細い黒線が構造をつくり、少しの濃い青でリズムを加え、淡い黄色や淡い金色をほんの少し差すこともあります。周りに大きな余白をとり、小さくゆるやかな手書き風の注釈を数か所添えます。",
     "traits": [
-      "混合メディアのコラージュ",
+      "ミクストメディアのコラージュ",
       "写真と線画",
-      "淡い青と白",
+      "淡い青と白が基調",
       "中央の小さな画面",
       "手書きの注記"
     ],
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "연한 청백색 혼합 매체 삽화",
-    "tagline": "사진을 가운데에 놓인 작은 사진과 선화의 콜라주로 만들어 연한 파랑과 흰 바탕의 잡지 삽지처럼 꾸밉니다.",
+    "name": "안개빛 파랑 조각사진 · 혼합 매체 콜라주 · 종이 앨범",
+    "old_name": "연한 청백색 혼합 매체 삽화",
+    "open": "연한 파랑이 번진 흰 종이 위에 반투명 테이프로 작고 가장자리가 뜯긴 사진을 붙였어요. 가는 검은 선이 가장자리에서 뻗어 나오고, 주변에는 손글씨로 짧은 문장 몇 줄이 흩어져 있어요.",
+    "points": [
+      {
+        "title": "테이프가 꽃의 자리를 바꿔요",
+        "text": "호숫가 교회 그림에서는 보라색 붓꽃이 가장자리가 뜯긴 미색 종이 위에 놓여 있어요. 회백색 테이프가 노란색과 흰색 작은 꽃의 줄기를 가로로 붙잡고, 아래로 줄기 한 토막이 드러나요. 종잇조각과 테이프 덕분에 호숫가의 꽃이 종이 위 표본이 됐어요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "네모 안에 갇히지 않은 파도",
+        "text": "해질녘 서핑 그림에서는 사진이 중앙에 반듯하게 붙어 있지만, 가는 검은 선은 경계를 지키지 않아요. 파도 위를 가로지를 때는 흰 선이 되고, 오른쪽으로 휘어 나갔다가 다시 검은 선으로 돌아와요. 이 한 줄이 틀 밖으로 나가며 파도 꼭대기의 흐름을 종이 위로 끌어와요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "'작은 사진 중앙 배치'는 사진이 차지하는 면적을 정하는 방법이에요. 사진을 중앙의 작은 조각으로 줄이면 오히려 가까이 들여다보게 돼요. 앨범에 끼워 둔 사진 한 장 같죠. 조금 흐릿하게 찍힌 단체 사진에도 쓸 수 있어요. 사진이 작으면 흐릿함이 덜 눈에 띄거든요.",
+    "trick_prompt": "연한 파랑이 번진 흰 수채화 종이 배경, 작은 화면 중앙 배치, 가장자리 뜯긴 사진과 반투명 테이프; 주변에 가는 검은 선화, 찢긴 종잇조각, 손글씨 짧은 문장을 흩어 배치.",
+    "when": "여행 풍경과 바닷가의 일상: 호숫가 마을, 바다 위 범선, 또는 담장 위에 줄지어 앉은 고양이.",
+    "tagline": "사진을 중앙의 작은 사진 조각과 선화를 더한 콜라주로 바꿔, 연한 파랑과 흰색 바탕 위에 놓인 잡지 삽지처럼 보여요.",
     "look": "진짜 주인공은 화면 가운데의 작은 한 칸으로 줄어들어 잡지 삽지, 다이어리 속지, 콜라주 카드처럼 사진 조각, 가는 검은 선화, 손글씨 같은 메모, 종잇조각, 약간의 콜라주 도형으로 이루어지며, 자르거나 줄이거나 조합해도 됩니다. 둘레에는 보조 선화, 종잇조각, 화살표, 기호, 작은 글자가 아주 조금 있을 뿐이고 가끔 마스킹테이프나 메모지 느낌이 더해집니다. 바탕은 연한 파랑, 안개 파랑, 파우더 블루, 흰색, 미색이고 가는 검은 선이 구조를 잡으며, 약간의 짙은 파랑으로 리듬을 주고 연한 노랑이나 옅은 금색을 조금 더할 수 있습니다. 둘레에 넓은 여백을 두고 작고 느슨한 손글씨 느낌의 주석을 몇 군데 둡니다.",
     "traits": [
       "혼합 매체 콜라주",
       "사진과 선화",
-      "연한 파랑과 흰색",
-      "가운데 작은 화면",
+      "연한 파랑과 흰색이 주조를 이루는 색감",
+      "중앙의 작은 화면",
       "손글씨 메모"
     ],
     "good": [
@@ -107,14 +158,31 @@
     ]
   },
   "ar": {
-    "name": "صفحة كولاج بوسائط مختلطة وأزرق فاتح",
-    "tagline": "يحوّل الصورة إلى كولاج صغير في الوسط من صورة ورسم خطي، كصفحة مُدرجة في مجلة على أزرق فاتح وأبيض.",
+    "name": "صورة مهدّبة بأزرق ضبابي · كولاج بوسائط مختلطة · ألبوم ورقي",
+    "old_name": "صفحة كولاج بوسائط مختلطة وأزرق فاتح",
+    "open": "على ورق أبيض تتدرج عليه لمسات زرقاء فاتحة، تُثبَّت قطعة صغيرة من صورة ذات حواف ممزقة بشريط شبه شفاف. تمتد خطوط سوداء رفيعة من أطرافها، وتتوزع حولها عبارات قصيرة مكتوبة بخط اليد.",
+    "points": [
+      {
+        "title": "الشريط يغيّر مكان الزهور",
+        "text": "في صورة الكنيسة المطلة على البحيرة، تستقر زهور السوسن البنفسجية على ورق ذي حواف ممزقة بلون عاجي. يثبّت شريط رمادي مائل إلى البياض سيقان الزهور الصفراء والبيضاء، بينما يظهر جزء منها من أسفله. بفضل قصاصة الورق والشريط، تبدو زهور الضفة كأنها عيّنة نباتية على الورق.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "الإطار لا يحبس الموجة",
+        "text": "في صورة ركوب الأمواج عند الغروب، ثُبّتت الصورة بانتظام في الوسط، لكن الخط الأسود الرفيع لم يلتزم بحدودها. يعبر سطح الموجة فيتحول إلى خط أبيض، ثم ينعطف إلى اليمين ويعود أسود. هذه اللمسة التي تتجاوز الإطار تسحب مسار الموجة إلى الورق.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "«صورة صغيرة في الوسط» تتحكم في المساحة التي تشغلها الصورة. حين تصغر الصورة وتتمركز، يقترب منها المشاهد ليتأملها، كأنه عثر عليها بين صفحات ألبوم. ويمكن استخدام صورة جماعية غير واضحة قليلاً أيضاً؛ فصغر الصورة يجعل الضبابية أقل ظهوراً.",
+    "trick_prompt": "خلفية ورقية بيضاء بتدرجات من الألوان المائية الزرقاء الفاتحة، صورة صغيرة ذات حواف ممزقة في الوسط، مع شريط شبه شفاف؛ وزّع حولها رسومات خطية سوداء رفيعة، وقصاصات ورق ممزقة، وعبارات قصيرة مكتوبة بخط اليد.",
+    "when": "لمناظر السفر ومشاهد الحياة اليومية على البحر: بلدة على ضفة بحيرة، أو قارب شراعي في البحر، أو صف من القطط فوق جدار.",
+    "tagline": "يحوّل الصورة إلى قصاصة صغيرة في الوسط تجمع صورة وخطوطاً مرسومة، كصفحة مجلة مُدرجة على خلفية زرقاء فاتحة وبيضاء.",
     "look": "يُصغَّر العنصر الحقيقي في كتلة صغيرة في الوسط، كصفحة مُدرجة في مجلة أو صفحة دفتر يوميات أو بطاقة كولاج، مؤلفة من شذرات فوتوغرافية ورسم خطي أسود رفيع وملاحظات بخط يشبه اليد وقصاصات ورق وبضعة أشكال ملصقة؛ ويمكن قصها أو ضغطها أو جمعها. لا يحيط بها إلا قليل من الخطوط المساعدة أو قصاصات الورق أو الأسهم أو الرموز أو الكلمات الصغيرة، وأحياناً لمحة من شريط لاصق أو ورقة ملاحظات. الأرضية أزرق فاتح أو أزرق ضبابي أو أزرق بودري أو أبيض أو أبيض مائل إلى الكريمي، تمنحها الخطوط السوداء الرفيعة بنيتها، ويضيف قليل من الأزرق الداكن إيقاعاً، وقد تظهر لمسة من الأصفر الفاتح أو الذهبي الناعم. يحيط بها فراغ واسع، مع ملاحظات صغيرة مسترخية بخط يشبه اليد.",
     "traits": [
       "كولاج بوسائط مختلطة",
       "صورة مع رسم خطي",
-      "أزرق فاتح وأبيض",
-      "كتلة صغيرة في الوسط",
+      "درجات زرقاء فاتحة وبيضاء",
+      "صورة صغيرة في الوسط",
       "ملاحظات بخط اليد"
     ],
     "good": [

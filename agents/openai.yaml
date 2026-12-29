@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 207"
   short_description: "雾蓝毛边照·混合媒介拼贴·纸面相册：把照片做成居中的一小块照片加线稿拼贴，浅蓝白底，配手写式注记"
-  default_prompt: "Use $xxd-panel-207 to turn my photo into Airy Blue Mixed-media Collage Insert artwork."
+  default_prompt: "Use $xxd-panel-207 to turn my photo into Mist-Blue Deckled Photo artwork."

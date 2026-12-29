@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 207｜Airy Blue Mixed-media Collage Insert
+# XXD Panel 207｜Mist-Blue Deckled Photo · Mixed-Media Collage · Paper Album
 
 **Turns a photo into a small centred photo-and-line collage, like a magazine insert on pale blue and white.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+On white paper washed with pale blue, a small deckle-edged photo is held by translucent tape. Fine black linework reaches out from its edges, with a few short handwritten phrases scattered around it.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Tape gives the flowers a new home"><br><strong>Tape gives the flowers a new home</strong><br>In the lakeside church image, purple irises rest on warm-white deckle-edged paper. A strip of grey-white tape is stuck across the stems of the little yellow and white flowers, with a short length showing below it. The paper and tape turn lakeside blooms into specimens on a page.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="The wave spills past the frame"><br><strong>The wave spills past the frame</strong><br>In the sunset surfing image, the photo sits neatly in the centre, but the fine black line ignores the border. As it crosses the wave, it turns white, then loops out to the right and turns black again. That single line stepping outside the frame draws the wave's path onto the page.</td>
+  </tr>
+</table>
+
+**Steal this trick:** “Small image centred” is about how much space the photo takes up. Shrink it to a small patch in the middle and people lean in to look, as if they've found a photo tucked into an album. It works for slightly blurry group photos too: when the photo is small, the blur is less noticeable.
+
+Copy this line:
+
+> Pale blue and white watercolour-washed paper background, a small deckle-edged photo centred on the page, held with translucent tape; fine black line drawings, torn paper scraps and short handwritten notes scattered around it.
+
+**When to use it:** Travel scenes and everyday moments by the sea: a lakeside town, a sailboat on the water, or a row of cats on a wall.
+
+**Formerly:** Airy Blue Mixed-media Collage Insert<br>**Keywords:** Mixed-media collage · Photo plus line art · Light blue and white · Small centred block · Handwritten notes
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 207 prompt.
 
-- **What it looks like:** The real subject is shrunk into a small block in the middle, like a magazine insert, a journal page or a collage card, made of photo fragments, fine black line drawing, handwritten-style notes, scraps of paper and a few collage shapes; it can be cropped, compressed or combined. Around it are only a few extra line marks, paper pieces, arrows, symbols or small words, now and then with a hint of tape or a sticky note. The ground is light blue, misty blue, powder blue, white or off-white, fine black lines give structure, a little deep blue adds rhythm, and a touch of pale yellow or soft gold may appear. Wide whitespace surrounds it, with a few small, relaxed, handwritten-style notes.
-- **Keywords:** Mixed-media collage · Photo plus line art · Light blue and white · Small centred block · Handwritten notes
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
